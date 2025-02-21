@@ -1,1 +1,1 @@
-Welcome to the ForgeAction wiki!
+Seja bem viado ao Wiki de ForgeAction!
